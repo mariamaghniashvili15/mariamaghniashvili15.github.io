@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "FunnelSans";
+    background-color: rgb(247, 246, 244);
+    overflow-x: hidden;
+}
+
+@font-face {
+    font-family: "FunnelSans";
+    src: url(FunnelSans-Regular.ttf);
+}
+
+@font-face {
+    font-family: "TikTokSans";
+    src: url(TikTokSans-Light.ttf)
+}
+
+p,
+li {
+    font-family: "TikTokSans";
+}
+
+
+.circle1 {
+    width: 25px;
+    height: 25px;
+    background-color: rgb(255, 136, 0);
+    border-radius: 50%;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.span1 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+.job h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.div1 {
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.div2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    padding: 50px 330px 100px 330px;
+
+}
+
+.right-col {
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+    padding-top: 150px;
+}
+
+.job-header {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.date {
+    min-width: 140px;
+    text-align: right;
+    color: rgb(90, 90, 90);
+}
+
+
+.job-text {
+    max-width: 420px;
+    margin-left: 180px;
+    margin-top: -5px;
+    line-height: 26px;
+}
+
+hr {
+    margin-top: 50px;
+    margin: 30px;
+    color: rgb(81, 81, 81);
+}
+
+.container4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    margin-top: -50px;
+}
+
+.container4-p1 {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 1px;
+}
+
+.container4-p2 {
+    color: rgb(60, 60, 60);
+    margin-top: 1px;
+    font-size: 15px;
+}
+
+.container4-p3 {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.container4-p4 {
+    font-size: 12px;
+    color: rgb(69, 68, 68);
+}
+
+
+
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .circle1 {
+        margin-left: 0;
+    }
+
+    .div1 {
+        padding: 10px 0 0 0;
+    }
+
+
+    .left-col h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    .left-col h2 {
+        font-size: 25px;
+        margin-bottom: 40px;
+        margin-top: 25px;
+        font-weight: bold;
+    }
+
+    .left-col h3 {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .div2 {
+        display: block;
+        padding: 20px;
+        padding-top: 0;
+        gap: 40px;
+    }
+
+    .right-col {
+        margin-top: 10px;
+        gap: 30px;
+        padding-top: 0;
+    }
+
+    .job-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        margin-bottom: 10px;
+        margin-top: -25px;
+    }
+
+    .date {
+        min-width: 0;
+        font-size: 15px;
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+
+    .job-text {
+        margin-left: 0;
+        max-width: 100%;
+    }
+
+    .br01 {
+        display: block;
+    }
+
+    br {
+        display: none;
+    }
+    
+    hr { 
+        margin: 20px 0; 
+    }
+
+    .container4 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 0 20px 30px 20px;
+        margin-top: 0;
+    }
+
+    .container4-p1 {
+        font-size: 20px;
+        margin: 0;
+    }
+
+    .container4-p2 {
+        font-size: 17px;
+        margin: 2px 0 10px 0;
+    }
+
+    .container4-p3 {
+        font-size: 20px;
+    }
+
+    .container4-p4 {
+        font-size: 13px;
+        margin-top: 10px;
+    }
+}
